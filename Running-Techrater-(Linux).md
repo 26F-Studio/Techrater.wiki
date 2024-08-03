@@ -1,5 +1,3 @@
-**Note: this guide is currently incomplete.**
-
 # Cloning the repo
 Install Git if you haven't, then clone the repo:
 ```sh
