@@ -41,4 +41,4 @@ cmake --build build
 TODO
 
 # Running the project
-Once built, you can run the executable in `./build/main`.
+Once built, you can run the executable in `./build/Techrater`.
