@@ -5,6 +5,15 @@ git clone https://github.com/26F-Studio/Techrater --recurse
 ```
 You can also use the `--depth 1` argument to only get the latest version of the repo to speed up your download.  
 
+# Install dependencies
+Some of Techrater's dependencies require you to install some packages.  
+This command will install some of them:
+```sh
+sudo apt install gcc build-essential pkg-config autoconf flex
+```
+Note that this may not install all of them.  
+If installing dependencies through vcpkg fails because you don't have something from a package manager, you can do `sudo apt install <package>` to install it.
+
 # Setting up vcpkg
 This project uses vcpkg to manage dependencies.  
 Bootstrap vcpkg:
