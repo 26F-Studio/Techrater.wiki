@@ -1,13 +1,22 @@
 **Note: this guide is currently incomplete.**
 
 # Cloning the repo
-Install Git if you haven't, then run `git clone https://github.com/26F-Studio/Techrater --recurse`.  
+Install Git if you haven't, then clone the repo:
+```sh
+git clone https://github.com/26F-Studio/Techrater --recurse
+```
 You can also use the `--depth 1` argument to only get the latest version of the repo to speed up your download.  
 
 # Setting up vcpkg
 This project uses vcpkg to manage dependencies.  
-Bootstrap vcpkg by running `./vcpkg/bootstrap-vcpkg.sh`.  
-Then, install all the dependencies by running `./vcpkg/vcpkg install`.  
+Bootstrap vcpkg:
+```sh
+./vcpkg/bootstrap-vcpkg.sh
+```  
+Then, install all the dependencies:
+```sh
+./vcpkg/vcpkg install
+```
 This will probably take around 15 minutes on a low-end PC.
 
 ## Handling dependency errors
