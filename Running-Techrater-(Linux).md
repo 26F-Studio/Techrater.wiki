@@ -9,7 +9,7 @@ You can also use the `--depth 1` argument to only get the latest version of the 
 Some of Techrater's dependencies require you to install some packages.  
 This command will install some of them:
 ```sh
-sudo apt install gcc build-essential pkg-config autoconf flex
+sudo apt install gcc build-essential pkg-config autoconf flex libcrypto++-dev libcrypto++-doc libcrypto++-utils
 ```
 Note that this may not install all of them.  
 If installing dependencies through vcpkg fails because you don't have something from a package manager, you can do `sudo apt install <package>` to install it.
