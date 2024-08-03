@@ -1,0 +1,35 @@
+**Note: this guide is currently incomplete.**
+
+# Cloning the repo
+Install Git if you haven't, then run `git clone https://github.com/26F-Studio/Techrater --recurse`.  
+You can also use the `--depth 1` argument to only get the latest version of the repo to speed up your download.  
+
+# Setting up vcpkg
+This project uses vcpkg to manage dependencies.  
+Bootstrap vcpkg by running `./vcpkg/bootstrap-vcpkg.sh`.  
+Then, install all the dependencies by running `./vcpkg/vcpkg install`.  
+This will probably take around 15 minutes on a low-end PC.
+
+## Handling dependency errors
+If some of the dependencies error out during installation, you can try this:
+1. **Read the error message.** If it has instructions on how to fix it (e.g. "install X from your package manager"), then follow it.  
+2. **Read the error log.** If it says that it needs an export to ZIC, for example, you can run `export ZIC=/usr/sbin/zic` and then try again.
+
+# Building the project
+The project uses CMake for building.  
+Configure the project:
+```sh
+cmake -S . -B build
+```
+This shouldn't take too long.  
+
+Then, build the project:
+```sh
+cmake --build build
+```
+
+## Handling build errors
+TODO
+
+# Running the project
+Once built, you can run the executable in `./build/main`.
