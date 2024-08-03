@@ -23,7 +23,7 @@ If some of the dependencies error out during installation, you can try this:
 2. **Read the error log.** If it says that it needs an export to ZIC, for example, you can run `export ZIC=/usr/sbin/zic` and then try again.
 
 # Building the project
-The project uses CMake for building.  
+The project uses CMake for building, so make sure to install that first.  
 Configure the project:
 ```sh
 cmake -S . -B build
