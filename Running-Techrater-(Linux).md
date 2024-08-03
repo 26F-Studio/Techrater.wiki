@@ -37,8 +37,9 @@ Then, build the project:
 cmake --build build
 ```
 
-## Handling build errors
-TODO
+# Creating your config
+There is a `config.default.json` on the project root.  
+You can copy it and name your copy `config.json`, and modify it as needed.
 
 # Running the project
-Once built, you can run the executable in `./build/Techrater`.
+Assuming the build finishes smoothly, you should be able to find an executable in `./build/Techrater`. You can run it to start Techrater.
