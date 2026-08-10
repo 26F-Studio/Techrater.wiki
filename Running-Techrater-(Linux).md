@@ -1,3 +1,17 @@
+# BACKSTORY & DISCLAIMER
+
+Due to how inactive `Particle_G` has been, as a main developer, they are unlikely to respond to any inquiries about this repo.
+
+Unfortunately, they also aren't really known to provide much documentation on setup instructions, if at all.
+
+This guide is **the community's best effort to provide decent documentation**.
+
+This is **AI-ASSISTED DOCUMENTATION**, not made by `Particle_G`. Although it "works" as of **August 2024** (confirmed by `@Not-A-Normal-Robot` and `@SweetSea-ButImNotSweet`), this may not align with best practices.
+
+**Keep in mind that incorrect documentation can sometimes be worse than no documentation. If you think something's off and you are more experienced, you should consider following that gut feeling.**
+
+That said, we welcome constructive improvements to this rather lackluster documentation, especially if you have prior experience with C++ and Drogon.
+
 # Cloning the repo
 Install Git if you haven't, then clone the repo:
 ```sh
